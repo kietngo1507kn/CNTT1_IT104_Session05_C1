@@ -1,0 +1,22 @@
+* {
+        font-family: Verdana, sans-serif;
+        line-height: 1.6;
+        color: rgb(51, 51, 51);
+        background-color: rgb(250, 248, 240);
+    }
+
+    h1 {
+        color: rgb(27, 94, 32);
+    }
+
+    h2 {
+        color: hsl(150, 45%, 28%);
+    }
+       
+    strong {
+        color: darkred;
+    }
+
+    blockquote {
+        background-color: rgba(27, 94, 32, 0.08);
+    }
